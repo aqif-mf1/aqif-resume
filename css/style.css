@@ -1,0 +1,183 @@
+/* === GLOBAL STYLES - Minimalist & Soft Aesthetic === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FFFAF7;
+    color: #4A4039;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+/* === NAVIGATION === */
+nav {
+    text-align: center;
+    padding: 25px 0;
+    background-color: #F2E8DF;
+    margin-bottom: 30px;
+    border-radius: 0 0 12px 12px;
+}
+
+nav a {
+    margin: 0 12px;
+    color: #4A4039;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #A68A74;
+    text-decoration: underline;
+}
+
+/* === HEADINGS === */
+h1 {
+    text-align: center;
+    color: #4A4039;
+    font-size: 28px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #D4B9A3;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #5C5047;
+    font-size: 22px;
+    margin: 25px 0 15px;
+}
+
+h3 {
+    font-size: 18px;
+    color: #6B5F56;
+    margin: 20px 0 10px;
+}
+
+/* === TEXT FORMATTING === */
+p {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+strong {
+    color: #3A342F;
+}
+
+em {
+    color: #7A6F66;
+}
+
+u {
+    text-decoration-color: #D4B9A3;
+    text-decoration-thickness: 2px;
+}
+
+.highlight {
+    color: #A68A74;
+    font-weight: 500;
+}
+
+/* === IMAGES === */
+img {
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.06);
+    margin: 10px 0;
+}
+
+.img-center {
+    display: block;
+    margin: 20px auto;
+}
+
+.img-thumbnail {
+    width: 150px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.img-thumbnail:hover {
+    transform: scale(1.05);
+}
+
+/* === LISTS === */
+ul.custom-list {
+    list-style: none;
+    padding-left: 20px;
+    margin: 15px 0;
+}
+
+ul.custom-list li::before {
+    content: "✿";
+    color: #D4B9A3;
+    padding-right: 10px;
+}
+
+ol {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+ol li {
+    margin-bottom: 8px;
+}
+
+/* === TABLES === */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 20px 0;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+th {
+    background-color: #F2E8DF;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #F7F3F0;
+}
+
+tr:hover {
+    background-color: #FFFCFA;
+}
+
+/* === FOOTER === */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px 0;
+    border-top: 1px solid #EDE0D5;
+    font-size: 13px;
+    color: #8F847B;
+}
+
+/* === GALLERY GRID === */
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+/* === CLOCK === */
+#clock {
+    text-align: center;
+    font-size: 14px;
+    color: #887F77;
+    margin: 10px 0;
+}
