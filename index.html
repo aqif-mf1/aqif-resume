@@ -96,5 +96,13 @@
 <div class="legal"><span>&copy; 2026 Aqif. All rights reserved.</span><a href="#main">Back to top</a></div>
 </footer>
 <script src="js/script.js"></script>
+<script>
+/* Pause autoplay videos for visitors who prefer reduced motion */
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video[autoplay]').forEach(function (v) {
+    v.pause(); v.removeAttribute('autoplay'); v.setAttribute('controls', '');
+  });
+}
+</script>
 </body>
 </html>
