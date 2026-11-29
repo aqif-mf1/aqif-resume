@@ -68,3 +68,22 @@ mark{background:#E2D9F5;color:#000}pre{background:#0002;padding:1em;border-radiu
 @media(max-width:860px){.finder{grid-template-columns:1fr 1fr}.finder a{border-bottom:1px solid var(--line)}.split,.band .in,.foot-in{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,1fr)}.w3,.w4{grid-column:span 2}.tools{text-align:left}}
 @media(max-width:520px){.bento{grid-template-columns:1fr}.w2,.w3,.w4{grid-column:auto}.h2{grid-row:auto}.finder{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* Banner with entrance + slow drift animation */
+.banner { max-width: 1000px; margin: 0 auto 2rem; overflow: hidden; border-radius: 12px; }
+.banner img {
+  display: block; width: 100%; height: auto;
+  animation:
+    banner-in 1.2s ease-out both,
+    banner-drift 12s ease-in-out 1.2s infinite alternate;
+}
+@keyframes banner-in {
+  from { opacity: 0; transform: translateY(24px) scale(1.04); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes banner-drift {
+  from { transform: scale(1); }
+  to   { transform: scale(1.03); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .banner img { animation: none; }
+}
