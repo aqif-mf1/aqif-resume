@@ -1,25 +1,85 @@
 <!DOCTYPE html>
 <!-- Home | IMD318 Individual Project | Author: Aqif -->
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Aqif"><title>Home | Aqif's Personal Website</title><link rel="stylesheet" href="css/style.css"></head><body>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Aqif">
+<title>Home | Aqif's Personal Website</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 <a class="skip" href="#main">Skip to content</a>
-<header><nav><a href="index.html" class=on>Home</a><a href="biodata.html">Biodata</a><a href="education.html">Education</a><a href="experience.html">Experience</a><a href="family.html">Family</a><a href="gallery.html">Gallery</a><a href="reflection.html">Reflection</a><a href="sitemap.html">Sitemap</a></nav><div class="tools">Accessibility: <button onclick="size(2)">A+</button> <button onclick="size(-2)">A-</button> <button onclick="setMode('dark')">Dark</button> <button onclick="setMode('hc')">High contrast</button> <button onclick="setMode('')">Reset</button></div></header>
-<!-- Banner -->
-<header class="banner">
-  <img src="images/aqif.svg"
-       alt="Aqif, 2026/27. This page showcases my career milestones and professional achievements."
-       width="3790" height="1890">
-<main id="main" class>Right now</h2><p id="clock"></p><p><a href="#links">Jump to useful links</a></p></section>
-<section class="t img"><img src="images/me.svg" alt="Portrait of Aqif (placeholder)"></section>
-<section class="t c4 w2"><h2>Click to explore</h2><div class="scroll"><img src="images/map.svg" width="360" height="120" usemap="#nav" alt="Clickable map: Biodata, Education, Gallery"></div><map name="nav"><area shape="rect" coords="0,0,120,120" href="biodata.html" alt="Biodata"><area shape="rect" coords="120,0,240,120" href="education.html" alt="Education"><area shape="rect" coords="240,0,360,120" href="gallery.html" alt="Gallery"></map></section>
-<section class="t c5"><h2>Start here</h2><ol><li>Read my <a href="biodata.html">biodata</a></li><li>See my <a href="experience.html">experience</a></li><li>Browse the <a href="gallery.html">gallery</a></li></ol></section>
-<section class="t c3 w2" id="links"><h2>Useful links</h2><div class="thumbs"><a href="https://www.w3schools.com" target="_blank" rel="noopener"><img src="images/t1.svg" alt="">W3Schools</a><a href="https://github.com" target="_blank" rel="noopener"><img src="images/t2.svg" alt="">GitHub</a><a href="https://www.uitm.edu.my" target="_blank" rel="noopener"><img src="images/t3.svg" alt="">UiTM</a></div></section>
+
+<!-- Top bar: brand, navigation, accessibility tools -->
+<header>
+<a class="brand" href="index.html">Aqif</a>
+<nav aria-label="Main"><a href="index.html" class="on">Home</a><a href="biodata.html">Biodata</a><a href="education.html">Education</a><a href="experience.html">Experience</a><a href="family.html">Family</a><a href="gallery.html">Gallery</a><a href="reflection.html">Reflection</a><a href="sitemap.html">Sitemap</a></nav>
+<div class="tools">Accessibility: <button onclick="size(2)">A+</button> <button onclick="size(-2)">A-</button> <button onclick="setMode('dark')">Dark</button> <button onclick="setMode('hc')">High contrast</button> <button onclick="setMode('')">Reset</button></div>
+</header>
+
+<!-- Hero banner + quick links -->
+<div class="hero"><div class="hero-in">
+<img src="images/aqif.svg" alt="Aqif, 2026/27. This page showcases my career milestones and professional achievements." width="2835" height="1417">
+</div></div>
+<nav class="finder" aria-label="Quick links">
+<a href="biodata.html"><b>Biodata</b><span>Who I am</span></a>
+<a href="education.html"><b>Education</b><span>What I study</span></a>
+<a href="experience.html"><b>Experience</b><span>What I have done</span></a>
+<a href="family.html"><b>Family</b><span>The people behind me</span></a>
+<a href="gallery.html"><b>Gallery</b><span>Photos and moments</span></a>
+</nav>
+
+<main id="main">
+<section class="sec mid">
+<p class="eyebrow">Personal portfolio 2026/27</p>
+<h1>Hi, I'm Aqif</h1>
+<p id="greet"></p>
+<p>I'm a <i>student</i> at <abbr title="Universiti Teknologi MARA">UiTM</abbr>. I built every page of this site by hand in a <mark>text editor</mark> for my <u>IMD318 individual project</u>.</p>
+<a class="btn" href="biodata.html">Read my biodata</a>
+</section>
+
+<section class="sec">
+<div class="sec-head"><div><p class="eyebrow">Explore</p><h2>Everything about me, in one place</h2></div><p>Slide sideways to browse every page of my resume.</p></div>
+<div class="rail">
+<article class="card"><div class="art a1" aria-hidden="true"></div><div class="body"><h3>Biodata</h3><p>My personal details.</p><a href="biodata.html">View biodata</a></div></article>
+<article class="card"><div class="art a2" aria-hidden="true"></div><div class="body"><h3>Education</h3><p>Where I study and what I learn.</p><a href="education.html">View education</a></div></article>
+<article class="card"><div class="art a3" aria-hidden="true"></div><div class="body"><h3>Experience</h3><p>Projects and work so far.</p><a href="experience.html">View experience</a></div></article>
+<article class="card"><div class="art a4" aria-hidden="true"></div><div class="body"><h3>Family</h3><p>The people who support me.</p><a href="family.html">Meet my family</a></div></article>
+<article class="card"><div class="art a5" aria-hidden="true"></div><div class="body"><h3>Gallery</h3><p>Photos and moments I enjoy.</p><a href="gallery.html">Open gallery</a></div></article>
+</div>
+</section>
+
+<section class="sec">
+<div class="sec-head"><div><p class="eyebrow">Quick tour</p><h2>Find your way around</h2></div></div>
+<div class="split">
+<div class="t img"><img src="images/me.svg" alt="Portrait of Aqif (placeholder)"></div>
+<div class="t c4"><h3>Click to explore</h3>
+<div class="scroll"><img src="images/map.svg" width="360" height="120" usemap="#nav" alt="Clickable map: Biodata, Education, Gallery"></div>
+<map name="nav"><area shape="rect" coords="0,0,120,120" href="biodata.html" alt="Biodata"><area shape="rect" coords="120,0,240,120" href="education.html" alt="Education"><area shape="rect" coords="240,0,360,120" href="gallery.html" alt="Gallery"></map>
+<h3>Start here</h3>
+<ol><li>Read my <a href="biodata.html">biodata</a></li><li>See my <a href="experience.html">experience</a></li><li>Browse the <a href="gallery.html">gallery</a></li></ol></div>
+</div>
+</section>
+
+<section class="sec" id="links">
+<div class="sec-head"><div><p class="eyebrow">Useful links</p><h2>Where I learn and build</h2></div></div>
+<div class="t c3 thumbs"><a href="https://www.w3schools.com" target="_blank" rel="noopener"><img src="images/t1.svg" alt="">W3Schools</a><a href="https://github.com" target="_blank" rel="noopener"><img src="images/t2.svg" alt="">GitHub</a><a href="https://www.uitm.edu.my" target="_blank" rel="noopener"><img src="images/t3.svg" alt="">UiTM</a></div>
+</section>
 </main>
-<footer class="bento">
-<div class="t c1 w2"><p><strong>Statement of responsibility:</strong> this page was designed, written and is maintained by Aqif as the IMD318 individual project at <abbr title="Universiti Teknologi MARA">UiTM</abbr>.</p></div>
-<div class="t c2"><p>Created <time datetime="2026-11-29">29 Nov 2026</time><br>Updated <time datetime="2026-11-29">29 Nov 2026</time></p></div>
-<div class="t c3"><p><a href="aqifjuhari1906@gmail.com">aqifjuhari1906@gmail.com</a><br><a href="#main">Back to top</a> | <a href="sitemap.html">Sitemap</a></p></div>
-</footer>="bento">
-<section class="t c1 w2 h2">
-</header><h1>Hi, I'm Aqif</h1><p id="greet"></p><p>I'm a <i>student</i> at <abbr title="Universiti Teknologi MARA">UiTM</abbr>. I built every tile of this site by hand in a <mark>text editor</mark> for my <u>IMD318 individual project</u>.</p></section>
-<section class="t c2"><h2
-<script src="js/script.js"></script></body></html>
+
+<!-- Live clock band -->
+<section class="band"><div class="in"><div><p class="eyebrow">Right now</p><h2>Welcome, wherever you are</h2></div><div><p id="clock"></p><p><a href="#links">Jump to useful links</a></p></div></div></section>
+
+<footer class="site-foot">
+<div class="foot-in">
+<div><h2>Statement of responsibility</h2><p>This page was designed, written and is maintained by Aqif as the IMD318 individual project at <abbr title="Universiti Teknologi MARA">UiTM</abbr>.</p></div>
+<div><h2>Pages</h2><ul><li><a href="biodata.html">Biodata</a></li><li><a href="education.html">Education</a></li><li><a href="experience.html">Experience</a></li></ul></div>
+<div><h2>More</h2><ul><li><a href="family.html">Family</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reflection.html">Reflection</a></li><li><a href="sitemap.html">Sitemap</a></li></ul></div>
+<div><h2>Contact and dates</h2><p><a href="mailto:youremail@example.com">youremail@example.com</a></p><p>Created <time datetime="2026-11-29">29 Nov 2026</time><br>Updated <time datetime="2026-11-29">29 Nov 2026</time></p></div>
+</div>
+<div class="legal"><span>&copy; 2026 Aqif. All rights reserved.</span><a href="#main">Back to top</a></div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
