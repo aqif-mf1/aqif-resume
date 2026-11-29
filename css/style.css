@@ -94,3 +94,14 @@ mark{background:#E2D9F5;color:#000}pre{background:#0002;padding:1em;border-radiu
 .art{overflow:hidden}
 .art img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .card:hover .art img{transform:scale(1.06)}
+/* Favourites beside the portrait */
+.favs{display:grid;gap:14px}
+.fav{display:grid;grid-template-columns:150px 1fr;gap:1.1em;align-items:center;padding:.8em}
+.fav img,.fav video{display:block;width:100%;height:110px;object-fit:cover;border-radius:16px;background:var(--c3)}
+.fav h3{margin:0 0 .2em;font-size:1.15em}
+.fav p{margin:0;color:var(--mut)}
+.fav .eyebrow{margin:0 0 .3em}
+.fav.music{grid-template-columns:1fr}
+.embed iframe{display:block;width:100%;border:0;border-radius:14px}
+.tour{margin-top:18px}
+@media(max-width:520px){.fav{grid-template-columns:1fr}.fav img,.fav video{height:160px}}
