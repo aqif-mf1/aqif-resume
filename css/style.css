@@ -96,12 +96,15 @@ mark{background:#E2D9F5;color:#000}pre{background:#0002;padding:1em;border-radiu
 .card:hover .art img{transform:scale(1.06)}
 /* Favourites beside the portrait */
 .favs{display:grid;gap:14px}
-.fav{display:grid;grid-template-columns:150px 1fr;gap:1.1em;align-items:center;padding:.8em}
-.fav img,.fav video{display:block;width:100%;height:110px;object-fit:cover;border-radius:16px;background:var(--c3)}
+.fav{display:grid;grid-template-columns:1.5fr 1fr;gap:1.2em;align-items:center;padding:.8em}
+.vid{position:relative;border-radius:16px;overflow:hidden;background:var(--c3)}
+.vid video{display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:cover}
+.mute{position:absolute;right:10px;bottom:10px;border:0;border-radius:999px;padding:.35em 1em;background:#17151Dcc;color:#fff;font:inherit;font-size:.85em;cursor:pointer}
+.mute:hover{background:#17151D}
 .fav h3{margin:0 0 .2em;font-size:1.15em}
 .fav p{margin:0;color:var(--mut)}
 .fav .eyebrow{margin:0 0 .3em}
 .fav.music{grid-template-columns:1fr}
 .embed iframe{display:block;width:100%;border:0;border-radius:14px}
 .tour{margin-top:18px}
-@media(max-width:520px){.fav{grid-template-columns:1fr}.fav img,.fav video{height:160px}}
+@media(max-width:520px){.fav{grid-template-columns:1fr}}
