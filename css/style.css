@@ -87,3 +87,6 @@ mark{background:#E2D9F5;color:#000}pre{background:#0002;padding:1em;border-radiu
 @media (prefers-reduced-motion: reduce) {
   .banner img { animation: none; }
 }
+/* Banner */
+.banner { max-width: 1000px; margin: 0 auto 2rem; }
+.banner img { display: block; width: 100%; height: auto; }
