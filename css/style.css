@@ -108,3 +108,15 @@ mark{background:#E2D9F5;color:#000}pre{background:#0002;padding:1em;border-radiu
 .embed iframe{display:block;width:100%;border:0;border-radius:14px}
 .tour{margin-top:18px}
 @media(max-width:520px){.fav{grid-template-columns:1fr}}
+/* Useful links: photo cards */
+.link-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.link-card{display:block;background:var(--wh);border-radius:22px;overflow:hidden;text-decoration:none;color:var(--tx);transition:transform .25s,box-shadow .25s}
+.link-card:hover{transform:translateY(-6px);box-shadow:0 14px 30px #2a273322}
+.lc-img{aspect-ratio:16/9;overflow:hidden;background:linear-gradient(135deg,#8E84A8,#DDD8E8)}
+.lc-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.link-card:hover .lc-img img{transform:scale(1.06)}
+.lc-body{padding:1.2em 1.4em 1.5em}
+.lc-body h3{margin:0 0 .3em}
+.lc-body p{margin:0 0 1em;color:var(--mut)}
+.lc-body span{color:var(--ink);border-bottom:1px solid var(--ink)}
+body.hc .link-card{border:2px solid #fff}
