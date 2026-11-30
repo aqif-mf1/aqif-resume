@@ -261,3 +261,5 @@ body.hc {
 .member dt{font-size:.78em;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
 .member dd{margin:0 0 .6em}
 body.hc .member{border:2px solid #fff}
+/* Family member photos */
+.member img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;margin-bottom:1em;background:var(--c3)}
