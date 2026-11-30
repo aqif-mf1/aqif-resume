@@ -151,3 +151,15 @@ html{scroll-padding-top:6rem}
 .family figure{margin:0}
 .family img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .family figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2em 1.2em 1em;color:#fff;background:linear-gradient(transparent,#17151Dcc)}
+/* Education: phase cards with photos */
+html{scroll-padding-top:6rem}
+.phase{display:grid;grid-template-columns:1fr 1fr;gap:1.4em;align-items:center}
+.phase h2{margin:0 0 .3em}
+.phase ol{margin:.6em 0 0;padding-left:1.4em}
+.phase-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.phase-photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+@media(max-width:700px){.phase{grid-template-columns:1fr}}
+/* Footer social links (skip if you already added this) */
+.site-foot .social{display:flex;flex-wrap:wrap;gap:.5em;margin:0 0 1em}
+.social a{display:inline-block;padding:.3em .9em;border:1px solid #fff4;border-radius:999px;text-decoration:none;font-size:.9em}
+.social a:hover{background:#fff2}
