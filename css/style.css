@@ -129,6 +129,9 @@ body.hc .link-card{border:2px solid #fff}
 .skill-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2em 1.1em .9em;color:#fff;background:linear-gradient(transparent,#17151Dcc)}
 .skill-grid b{color:#fff;font:1.1em Georgia,serif}
 @media(max-width:700px){.skill-grid{grid-template-columns:1fr}.skill-grid figure:first-child{grid-row:auto}}
-
 /* Portrait on the biodata page: fixed height, keeps the lower part of the photo in view */
 .t.img.portrait img{height:360px;object-position:center 70%}
+/* Interests: 3 cards in a row */
+.int-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.int-grid .fav{grid-template-columns:1fr;align-items:start}
+.int-grid ul{margin:0;color:var(--mut)}
