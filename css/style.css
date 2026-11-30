@@ -231,3 +231,17 @@ body.hc .mile{border:2px solid #fff}
 .motto-box .swing {
   background: rgba(0, 0, 0, .25);
 }
+/* Home page: my own background picture */
+main#main:not(.bento) {
+  background:
+    linear-gradient(
+      color-mix(in srgb, var(--bg) 78%, transparent),
+      color-mix(in srgb, var(--bg) 78%, transparent)
+    ),
+    url("../images/bg-home.jpg") center / cover no-repeat;
+  background-attachment: fixed;
+}
+/* High contrast mode: keep it plain so text stays easy to read */
+body.hc main#main:not(.bento) {
+  background: none;
+}
