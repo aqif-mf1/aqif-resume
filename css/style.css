@@ -163,3 +163,11 @@ html{scroll-padding-top:6rem}
 .site-foot .social{display:flex;flex-wrap:wrap;gap:.5em;margin:0 0 1em}
 .social a{display:inline-block;padding:.3em .9em;border:1px solid #fff4;border-radius:999px;text-decoration:none;font-size:.9em}
 .social a:hover{background:#fff2}
+/* Education: phase cards with photos */
+html{scroll-padding-top:6rem}
+.phase{display:grid;grid-template-columns:1fr 1fr;gap:1.4em;align-items:center}
+.phase h2{margin:0 0 .3em}
+.phase ol{margin:.6em 0 0;padding-left:1.4em}
+.phase-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.phase-photos img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px}
+@media(max-width:700px){.phase{grid-template-columns:1fr}}
