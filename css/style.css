@@ -238,7 +238,7 @@ main#main:not(.bento) {
       color-mix(in srgb, var(--bg) 78%, transparent),
       color-mix(in srgb, var(--bg) 78%, transparent)
     ),
-    url("../images/bg-home.jpg") center / cover no-repeat;
+    url("../images/bg-home.jpeg") center / cover no-repeat;
   background-attachment: fixed;
 }
 /* High contrast mode: keep it plain so text stays easy to read */
