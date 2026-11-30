@@ -188,3 +188,30 @@ html{scroll-padding-top:6rem}
 .mile p{margin:0;color:var(--mut)}
 .mile .eyebrow{margin:0 0 .4em}
 body.hc .mile{border:2px solid #fff}
+.swing {
+  overflow: hidden;          /* hides the scrollbar */
+  white-space: nowrap;
+  border-radius: 14px;
+  padding: 1.2rem 0;
+}
+
+.swing-text {
+  display: inline-block;
+  font-family: monospace;    /* remove this if you want your normal font */
+  font-weight: 700;
+  animation: swing 8s ease-in-out infinite alternate;
+}
+
+/* Pause when the visitor hovers or focuses on it */
+.swing:hover .swing-text { animation-play-state: paused; }
+
+@keyframes swing {
+  from { transform: translateX(0);     margin-left: 0; }
+  to   { transform: translateX(-100%); margin-left: 100%; }
+}
+
+/* Accessibility: no movement for people who turn it off, text scrolls manually instead */
+@media (prefers-reduced-motion: reduce) {
+  .swing { overflow-x: auto; }
+  .swing-text { animation: none; }
+}
