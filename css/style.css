@@ -238,7 +238,7 @@ body {
       color-mix(in srgb, var(--bg) 78%, transparent),
       color-mix(in srgb, var(--bg) 78%, transparent)
     ),
-    url("../images/bg-home.jpg") center / cover no-repeat fixed;
+    url("../images/bg-home.jpeg") center / cover no-repeat fixed;
 }
 
 /* High contrast mode: no picture, so text stays readable */
