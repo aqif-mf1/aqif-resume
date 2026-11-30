@@ -215,3 +215,6 @@ body.hc .mile{border:2px solid #fff}
   .swing { overflow-x: auto; }
   .swing-text { animation: none; }
 }
+.swing-text {
+  animation: swing 12s ease-in-out infinite alternate;
+}
