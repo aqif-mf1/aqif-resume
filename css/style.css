@@ -178,3 +178,13 @@ html{scroll-padding-top:6rem}
   #primary .phase-photos,
   #diploma .phase-photos{order:0}
 }
+/* Experience: proud moments / milestones */
+.mile-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:1em}
+.mile{background:var(--wh);border-radius:20px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.mile:hover{transform:translateY(-5px);box-shadow:0 12px 26px #2a273322}
+.mile img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:var(--c3)}
+.mile div{padding:1em 1.2em 1.3em}
+.mile h3{margin:0 0 .3em;font-size:1.15em}
+.mile p{margin:0;color:var(--mut)}
+.mile .eyebrow{margin:0 0 .4em}
+body.hc .mile{border:2px solid #fff}
