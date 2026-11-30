@@ -218,3 +218,16 @@ body.hc .mile{border:2px solid #fff}
 .swing-text {
   animation: swing 12s ease-in-out infinite alternate;
 }
+.motto-box {
+  margin: 1.5rem 0;
+}
+.motto-box h2 {
+  font-size: 1.2rem;
+  margin: 0 0 .5rem;
+}
+.motto-box p {
+  margin: .6rem 0 0;
+}
+.motto-box .swing {
+  background: rgba(0, 0, 0, .25);
+}
