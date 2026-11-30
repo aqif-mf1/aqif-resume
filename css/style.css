@@ -252,3 +252,12 @@ body.hc {
     background-attachment: scroll;
   }
 }
+/* Family: member cards in one row */
+.fam-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.member{border-radius:24px;padding:1.2em 1.3em;transition:transform .2s}
+.member:hover{transform:translateY(-4px)}
+.member h3{margin:0 0 .6em;font-size:1.15em}
+.member dl{margin:0}
+.member dt{font-size:.78em;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.member dd{margin:0 0 .6em}
+body.hc .member{border:2px solid #fff}
