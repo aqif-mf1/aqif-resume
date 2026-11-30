@@ -44,7 +44,7 @@ nav a:hover{border-color:var(--ac)}nav a.on{background:var(--ac);color:#17151D;b
 .card .body{padding:1.2em 1.3em 1.5em}.card p{color:var(--mut);margin:0 0 .8em}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .split .t.img{min-height:320px}
-.band{background:var(--hd);color:var(--hdt);margin-top:4.5em;padding:3.5em 1em}.band .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr;gap:2em;align-items:center}
+.band{background:var(--hd);color:var(--hdt);margin-top:0;padding:1.5em 1em 2em}.band .in{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr;gap:2em;align-items:center}
 .band h2,.band .eyebrow{color:var(--hdt)}.band #clock{font:2.2em Georgia,serif;margin:0}.band a{color:var(--hdt)}
 /* 5. LEGACY BENTO TILES (still used by the other pages) */
 .bento{width:min(1000px,calc(100% - 28px));margin:1.4em auto;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;grid-auto-flow:dense}
