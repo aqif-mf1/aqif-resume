@@ -135,3 +135,7 @@ body.hc .link-card{border:2px solid #fff}
 .int-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .int-grid .fav{grid-template-columns:1fr;align-items:start}
 .int-grid ul{margin:0;color:var(--mut)}
+/* Footer social links */
+.site-foot .social{display:flex;flex-wrap:wrap;gap:.5em;margin:0 0 1em}
+.social a{display:inline-block;padding:.3em .9em;border:1px solid #fff4;border-radius:999px;text-decoration:none;font-size:.9em;transition:background .2s}
+.social a:hover{background:#fff2}
