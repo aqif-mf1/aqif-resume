@@ -231,17 +231,24 @@ body.hc .mile{border:2px solid #fff}
 .motto-box .swing {
   background: rgba(0, 0, 0, .25);
 }
-/* Home page: my own background picture */
-main#main:not(.bento) {
+/* My own background picture on every page */
+body {
   background:
     linear-gradient(
       color-mix(in srgb, var(--bg) 78%, transparent),
       color-mix(in srgb, var(--bg) 78%, transparent)
     ),
-    url("../images/bg-home.jpeg") center / cover no-repeat;
-  background-attachment: fixed;
+    url("../images/bg-home.jpg") center / cover no-repeat fixed;
 }
-/* High contrast mode: keep it plain so text stays easy to read */
-body.hc main#main:not(.bento) {
-  background: none;
+
+/* High contrast mode: no picture, so text stays readable */
+body.hc {
+  background: #000;
+}
+
+/* Phones: fixed backgrounds can glitch, so let it scroll */
+@media (max-width: 860px) {
+  body {
+    background-attachment: scroll;
+  }
 }
