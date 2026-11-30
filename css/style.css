@@ -120,3 +120,15 @@ mark{background:#E2D9F5;color:#000}pre{background:#0002;padding:1em;border-radiu
 .lc-body p{margin:0 0 1em;color:var(--mut)}
 .lc-body span{color:var(--ink);border-bottom:1px solid var(--ink)}
 body.hc .link-card{border:2px solid #fff}
+/* Skills: 3-photo bento (1 large + 2 small), caption sits on the photo */
+.skill-grid{display:grid;grid-template-columns:2fr 1fr;grid-auto-rows:220px;gap:14px}
+.skill-grid figure{position:relative;margin:0;border-radius:22px;overflow:hidden;background:var(--c3)}
+.skill-grid figure:first-child{grid-row:span 2}
+.skill-grid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.skill-grid figure:hover img{transform:scale(1.05)}
+.skill-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2em 1.1em .9em;color:#fff;background:linear-gradient(transparent,#17151Dcc)}
+.skill-grid b{color:#fff;font:1.1em Georgia,serif}
+@media(max-width:700px){.skill-grid{grid-template-columns:1fr}.skill-grid figure:first-child{grid-row:auto}}
+
+/* Portrait on the biodata page: fixed height, keeps the lower part of the photo in view */
+.t.img.portrait img{height:360px;object-position:center 70%}
