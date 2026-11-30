@@ -71,5 +71,17 @@ Be patient with your journey. Even the most beautiful things take time to unfold
 <div class="legal"><span>&copy; 2026 Aqif. All rights reserved.</span><a href="#main">Back to top</a></div>
 </footer>
 <script src="js/script.js"></script>
+<script>
+/* Mute / Unmute buttons (only one video plays with sound at a time) */
+document.querySelectorAll('.vid').forEach(function (box) {
+  var video = box.querySelector('video'), btn = box.querySelector('.mute');
+  btn.addEventListener('click', function () {
+    var turnOn = video.muted;
+    document.querySelectorAll('.vid video').forEach(function (v) { v.muted = true; });
+    document.querySelectorAll('.vid .mute').forEach(function (b) { b.textContent = 'Unmute'; b.setAttribute('aria-label', 'Unmute video'); });
+    if (turnOn) { video.muted = false; video.play(); btn.textContent = 'Mute'; btn.setAttribute('aria-label', 'Mute video'); }
+  });
+});
+</script>
 </body>
 </html>
