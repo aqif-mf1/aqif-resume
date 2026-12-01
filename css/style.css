@@ -263,9 +263,9 @@ body.hc {
 body.hc .member{border:2px solid #fff}
 /* Family member photos */
 .member img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;margin-bottom:1em;background:var(--c3)}
-.explore { padding: 0 16px; }
-.grid-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); max-width: 1100px; }
-.tile { height: 150px; display: flex; align-items: center; justify-content: center; color: #fff; text-decoration: none; font-size: 1.2rem; transition: transform .2s, filter .2s; }
+.explore { max-width: 1250px; margin: 24px auto; padding: 0; }
+.grid-nav { display: grid; grid-template-columns: repeat(4, 1fr); max-width: 620px; }
+.tile { height: 110px; display: flex; align-items: center; justify-content: center; color: #fff; text-decoration: none; font-size: 1.1rem; transition: transform .2s, filter .2s; }
 .tile:hover, .tile:focus-visible { transform: scale(1.05); filter: brightness(1.1); }
 .n1 { background: #4a3f6b; }
 .n2 { background: #5b4bdb; }
@@ -303,4 +303,7 @@ body.hc .member{border:2px solid #fff}
 @media (max-width: 900px) {
   .moment-row, .moment-row:nth-child(even) { grid-template-columns: 1fr; }
   .moment-row:nth-child(even) .moment-intro { order: 0; }
+}
+@media (max-width: 640px) {
+  .grid-nav { grid-template-columns: repeat(2, 1fr); max-width: none; }
 }
