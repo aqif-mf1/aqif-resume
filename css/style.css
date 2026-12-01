@@ -130,7 +130,8 @@ body.hc .link-card{border:2px solid #fff}
 .skill-grid b{color:#fff;font:1.1em Georgia,serif}
 @media(max-width:700px){.skill-grid{grid-template-columns:1fr}.skill-grid figure:first-child{grid-row:auto}}
 /* Portrait on the biodata page: fixed height, keeps the lower part of the photo in view */
-.t.img.portrait img{height:100%;min-height:360px;object-position:center 70%}
+.t.img.portrait{align-self:center}
+.t.img.portrait img{height:auto;min-height:0;object-fit:contain}
 /* Interests: 3 cards in a row */
 .int-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
 .int-grid .fav{grid-template-columns:1fr;align-items:start}
