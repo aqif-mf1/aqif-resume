@@ -285,3 +285,22 @@ body.hc .member{border:2px solid #fff}
   .grid-social { grid-template-columns: repeat(2, 1fr); }
   .grid-social a { height: auto; aspect-ratio: 1; }
 }
+.moments { max-width: 1250px; margin: 32px auto; padding: 0 16px; }
+.moment-list { display: grid; gap: 20px; }
+.moment-row { display: grid; grid-template-columns: 1.2fr repeat(3, 1fr); gap: 16px; align-items: stretch; }
+.moment-row:nth-child(even) { grid-template-columns: repeat(3, 1fr) 1.2fr; }
+.moment-row:nth-child(even) .moment-intro { order: 4; }
+
+.moment-intro { background: rgba(120, 100, 170, .18); border-radius: 24px; padding: 24px; display: flex; flex-direction: column; justify-content: center; }
+.moment-intro h3 { margin: 0 0 8px; font-size: 1.5rem; }
+.moment-intro p { margin: 0; }
+
+.moment-row figure { margin: 0; background: rgba(120, 100, 170, .12); border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; }
+.moment-row img, .moment-row video { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #222; }
+.moment-row figcaption { padding: 12px 16px 16px; font-size: .95rem; }
+.moment-row time { display: block; margin-top: 4px; font-size: .85rem; opacity: .75; }
+
+@media (max-width: 900px) {
+  .moment-row, .moment-row:nth-child(even) { grid-template-columns: 1fr; }
+  .moment-row:nth-child(even) .moment-intro { order: 0; }
+}
